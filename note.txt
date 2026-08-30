@@ -1,0 +1,8 @@
+true
+string
+array
+
+false
+undefined
+null,
+""

@@ -1,0 +1,87 @@
+body{
+  background: rgb(74, 151, 218);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+.todo-parent{
+  gap: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.todo-parent .addTodo{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+}
+.todo-parent .addTodo input{
+  width: 300px;
+  height: 40px;
+  padding: 0px 0px 0px 20px;
+  border-radius: 20px;
+  outline: 0;
+  border: 0;
+}
+.todo-parent .addTodo input[type="color"]{
+  width: 50px;
+  border-radius: 0px;
+  padding: 0;
+}
+.todo-parent .addTodo button{
+  width: 100%;
+  padding: 10px 0px;
+  font-weight: 600;
+  background: orange;
+  border-radius: 20px;
+  color: white;
+  border: 0;
+  cursor: pointer;
+}
+.todo-parent .map-todo{
+  background: white;
+  padding: 15px;
+  border-radius: 20px;
+  width: 400px;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+}
+.todo-parent .map-todo .todo{
+  display: flex;
+  align-items: center;
+}
+.todo-parent .map-todo .todo p:nth-child(1){
+  margin-right: 10px;
+  font-size: 17px;
+  font-weight: 600;
+}
+.todo-parent .map-todo .todo .color{
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+.todo-parent .map-todo .todo p:nth-child(3){
+  font-weight: 600;
+  font-size: 17px;
+  flex: 1;
+}
+.todo-parent .map-todo .todo button{
+  padding: 8px ;
+  margin: 0px 5px;
+  border-radius: 10px;
+  border: 0;
+  outline: 0;
+  color: white;
+  background: rgb(29, 198, 29);
+  cursor: pointer;
+  font-weight: 600;
+}
+.todo-parent .map-todo .todo button:nth-child(2){
+  background: orangered;
+}
